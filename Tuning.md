@@ -22,4 +22,10 @@ There are 3 test points on the right. They correspond to the first 3 potentiomet
 
 The stock resistances are as follows: RV1 - 16 Ohms, RV3 - 760 Ohms, RV4 - 390 Ohms, RV5 - 33 Ohms.
 
-RV1,3, and 4 increase resistance when turned clockwise and decrease when turned counterclockwise. RV5 is the opposite. 
+RV1, 3, and 4 increase resistance when turned clockwise and decrease when turned counterclockwise. RV5 is the opposite. 
+
+There is also a bank of selectable capacitors. They are selected using solder jumpers on the back: 
+
+![image](https://github.com/MBI-Ignitions/MBI_Ignition_Systems/assets/150179052/c7382dac-8168-40ab-b201-cb9fe95f12e4)
+
+Stock setting is 4.7uF + 0.47uF for about 5.17uF. Jumping each selector adds whatever value is listed, with 4.7u || 4.7u instead dividing the two when broken, giving 2.35uF instead. 
