@@ -28,7 +28,7 @@ There is also a bank of selectable capacitors. They are selected using solder ju
 
 ![image](https://github.com/MBI-Ignitions/MBI_Ignition_Systems/assets/150179052/c7382dac-8168-40ab-b201-cb9fe95f12e4)
 
-Stock setting is 4.7uF + 0.47uF for about 5.17uF. Jumping each selector adds whatever value is listed, with 4.7u || 4.7u instead dividing the two when broken, giving 2.35uF instead. 
+Stock setting is 4.7uF + 0.47uF for about 5.17uF. Jumping each selector adds whatever value is listed, with 4.7u || 4.7u instead dividing the two when connected, giving 2.35uF instead. 
 
 To tune the CDI correctly, there is a certain series of steps you will need to do:
 1. Take a measurement of each timing advance/retard at 1000 RPM increments. This will give you a baseline to work off of. 
