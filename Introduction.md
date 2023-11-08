@@ -1,5 +1,3 @@
-# Introduction to MBI Ignition Systems
-
 ## Our Goal
 Our ignition systems are meant to be a drop in solution to replace stock ignitions. They require little to no modification to the cases at the lowest level, but may eventually move to something compatible with small holes drilled. 
 
