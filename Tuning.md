@@ -5,10 +5,11 @@ If you are a beta test please reach out to me directly as there may be no label.
 
 ## Setting up for adjustment
 Before you begin your adjustment, there are a couple things that you should do first. 
-1. Remove any obstructions to the measurement points and potentiometers
-2. Record your starting values, or reset the resistances to stock.
-3. Attach a timing wheel and timing light if that is what you're going to use (HIGHLY RECOMMENED)
-4. Understand what each adjustment does, adjusting things randomly can lead to very bad stuff.
+1. Read the theory page to understand how to tune properly
+2. Remove any obstructions to the measurement points and potentiometers
+3. Record your starting values, or reset the resistances to stock.
+4. Attach a timing wheel and timing light if that is what you're going to use (HIGHLY RECOMMENED)
+5. Understand what each adjustment does, adjusting things randomly can lead to very bad stuff.
 
 ## Making adjustments
 Find the model and version you have on this wiki page, then follow the instructions for adjustments.
@@ -29,6 +30,10 @@ There is also a bank of selectable capacitors. They are selected using solder ju
 ![image](https://github.com/MBI-Ignitions/MBI_Ignition_Systems/assets/150179052/c7382dac-8168-40ab-b201-cb9fe95f12e4)
 
 Stock setting is 4.7uF + 0.47uF for about 5.17uF. Jumping each selector adds whatever value is listed, with 4.7u || 4.7u instead dividing the two when connected, giving 2.35uF instead. 
+
+## Schematic
+
+![image](https://github.com/MBI-Ignitions/MBI_Ignition_Systems/assets/89292508/77509bd5-cb1e-4595-8fc9-e3b14d12806c)
 
 To tune the CDI correctly, there is a certain series of steps you will need to do:
 1. Take a measurement of each timing advance/retard at 1000 RPM increments. This will give you a baseline to work off of. 
