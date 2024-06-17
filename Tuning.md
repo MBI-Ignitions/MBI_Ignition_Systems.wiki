@@ -39,12 +39,12 @@ To tune the CDI correctly, there is a certain series of steps you will need to d
 1. Take a measurement of each timing advance/retard at 1000 RPM increments. This will give you a baseline to work off of. 
 2. Begin by adjusting RV1, this will adjust your overall curve and most importantly the peak. Adjust it until the timing light reads the peak timing you want. It will follow work similar to the image below: 
 
-![jumpersA1](https://github.com/MBI-Ignitions/MBI_Ignition_Systems/assets/150179052/e6d560e5-b920-4165-b359-24e45b080fad)
+
 
 
 3. After getting the peak advance you want, begin adding or removing capacitance from the jumpers on the back. Stop the engine before adjusting. Adding more capacitance will make the timing drop faster, like the picture below: 
 
-![jumpersB3](https://github.com/MBI-Ignitions/MBI_Ignition_Systems/assets/150179052/38328bed-d6ad-4854-8e3b-a63da717acbe)
+
 
 4. The last three potentiometers, RV3, RV4, and RV5 are currently unknown. RV3 effects the charging of the capacitor bank, and theoretically will change how the tail end of the curve behaves. RV4 is the part of a voltage divider that connects to the SCR's gate. RV5 is the drain to this divider from the capacitor bank. 
 
